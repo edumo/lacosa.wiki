@@ -5,7 +5,10 @@ Para encender las luces hay una sección llamada "Mando escaleras" , se pulsa y 
 
 Proceso de encendido
 - Encendido fusibles
-- Encendido desde interfaz de edificio
+- Encendido desde interfaz de edificio de la iluminación de la cosa, planta baja -> sala de exposiciones -> mando equipo led esc
+- Encendido desde interfaz de edificio de la iluminación estática blanca de toda la escalera, planta baja -> sala de exposiciones -> mando escaleras
+( 1 encendido todo, piernas apagado todo)
+(1 encendido, piernas cerrada)
 - Conexión del ordenador y configuración a 1024x768 
  (Para osx) Para que la configuración de pantallasresolución en pantalla se sac
 - Reinicio de vsmpro
